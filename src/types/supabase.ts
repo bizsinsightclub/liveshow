@@ -21,6 +21,7 @@ export interface Database {
           likes_count?: number;
           created_at?: string;
         };
+        Relationships: [];
       };
       comments: {
         Row: {
@@ -41,8 +42,26 @@ export interface Database {
           content?: string;
           created_at?: string;
         };
+        Relationships: [
+          {
+            foreignKeyName: 'comments_post_id_fkey';
+            columns: ['post_id'];
+            isOneToOne: false;
+            referencedRelation: 'posts';
+            referencedColumns: ['id'];
+          }
+        ];
       };
     };
+    Views: Record<string, never>;
+    Functions: {
+      increment_likes: {
+        Args: { post_id: string };
+        Returns: undefined;
+      };
+    };
+    Enums: Record<string, never>;
+    CompositeTypes: Record<string, never>;
   };
 }
 
