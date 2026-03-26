@@ -1,5 +1,7 @@
 'use client';
 
+export const dynamic = 'force-dynamic';
+
 import { useEffect, useRef, useState } from 'react';
 import AdminPostCard from '@/components/admin/AdminPostCard';
 import FocusModal from '@/components/admin/FocusModal';

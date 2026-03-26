@@ -1,3 +1,5 @@
+export const dynamic = 'force-dynamic';
+
 import PostForm from '@/components/PostForm';
 import PostList from '@/components/PostList';
 

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh api:*)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm)",
+      "Bash(mkdir -p /tmp/liveshow-backup)",
+      "Bash(cp claude.md howtobuild.md /tmp/liveshow-backup/)",
+      "Bash(rm claude.md howtobuild.md)"
+    ]
+  }
+}
